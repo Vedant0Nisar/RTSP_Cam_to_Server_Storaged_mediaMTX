@@ -1,0 +1,16 @@
+# MediaMTX configuration for HTTP camera feeds
+
+rtspDisable: yes
+rtmpDisable: yes
+hlsDisable: yes
+webrtcDisable: yes
+
+rtspTransports: [tcp]
+
+paths:
+  cam1:
+    source: http://192.168.1.62:1040/video
+  cam2:
+    source: http://192.168.1.62:1050/video
+  cam3:
+    source: http://192.168.1.62:1060/video
